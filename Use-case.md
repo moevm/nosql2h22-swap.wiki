@@ -103,4 +103,4 @@
 
 
 
-![diagram](https://github.com/moevm/nosql2h22-swap/blob/main/use_case/Swap.drawio.png)
+![diagram](https://github.com/moevm/nosql2h22-swap/blob/main/use_case/Swap.png)
