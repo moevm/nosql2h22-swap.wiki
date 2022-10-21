@@ -126,4 +126,4 @@
     Переходит к списку загруженных предметов (экран 19)
 
 
-![diagram](https://github.com/moevm/nosql2h22-swap/blob/main/use_case/Swap2.png)
+![diagram](https://github.com/moevm/nosql2h22-swap/blob/main/use_case/Swap3.png)
